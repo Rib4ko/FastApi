@@ -1,5 +1,5 @@
 [project]
-name = "fastapipy"
+name = "fastapi_py"
 version = "0.1.0"
 description = "Add your description here"
 readme = "README.md"
@@ -10,5 +10,7 @@ dependencies = [
     "fastapi-users[sqlalchemy]>=15.0.3",
     "imagekitio>=5.2.0",
     "python-dotenv>=1.2.1",
+    "sqlalchemy>=2.0.46",
+    "streamlit>=1.54.0",
     "uvicorn[standard]>=0.40.0",
 ]
